@@ -1,0 +1,15 @@
+```python
+import random
+
+def generate_random_sentence():
+    subjects = ['I', 'You', 'He', 'She', 'They']
+    verbs = ['run', 'eat', 'sleep', 'study', 'play']
+    objects = ['football', 'music', 'cake', 'computer', 'book']
+
+    sentence = random.choice(subjects) + ' ' + random.choice(verbs) + ' ' + random.choice(objects) + '.'
+
+    return sentence
+
+for _ in range(10):
+    print(generate_random_sentence())
+```
